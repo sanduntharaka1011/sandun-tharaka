@@ -1,0 +1,82 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 4399 >>
+stream
+0.08 0.13 0.2 rg BT /F2 20 Tf 1 0 0 1 227 800 Tm (SANDUN THARAKA) Tj ET
+0.08 0.32 0.42 rg BT /F2 9.5 Tf 1 0 0 1 150 783 Tm (Information Technology Undergraduate | Aspiring AI/ML Engineer) Tj ET
+0.1 0.13 0.18 rg BT /F1 8.5 Tf 1 0 0 1 208 764 Tm (0755034801  |  sanduntharaka1011@gmail.com) Tj ET
+0.1 0.13 0.18 rg BT /F1 8.5 Tf 1 0 0 1 210 750 Tm (276/5\(4\), Himbutana, Mulleriyawa New Town) Tj ET
+0.1 0.13 0.18 rg BT /F1 8 Tf 1 0 0 1 225 736 Tm (GitHub: github.com/sanduntharaka1011) Tj ET
+0.1 0.13 0.18 rg BT /F1 8 Tf 1 0 0 1 197 722 Tm (LinkedIn: linkedin.com/in/sandun-tharaka-22a62b378) Tj ET
+0.68 0.75 0.80 RG 0.7 w 52 710 m 543 710 l S
+0.08 0.32 0.42 rg BT /F2 10 Tf 1 0 0 1 52 689 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.68 0.75 0.80 RG 0.7 w 52 684 m 543 684 l S
+0.1 0.13 0.18 rg BT /F1 8.8 Tf 1 0 0 1 52 669 Tm (Information Technology undergraduate aspiring to build a career in artificial intelligence and machine) Tj ET
+0.1 0.13 0.18 rg BT /F1 8.8 Tf 1 0 0 1 52 657.5 Tm (learning. Interested in computer vision, natural language processing, and data-driven systems. Building) Tj ET
+0.1 0.13 0.18 rg BT /F1 8.8 Tf 1 0 0 1 52 646 Tm (practical skills through hands-on projects in Python, machine learning, and data analysis, with a focus) Tj ET
+0.1 0.13 0.18 rg BT /F1 8.8 Tf 1 0 0 1 52 634.5 Tm (on useful real-world solutions.) Tj ET
+0.08 0.32 0.42 rg BT /F2 10 Tf 1 0 0 1 52 616 Tm (TECHNICAL SKILLS) Tj ET
+0.68 0.75 0.80 RG 0.7 w 52 611 m 543 611 l S
+0.08 0.32 0.42 rg BT /F2 9 Tf 1 0 0 1 65 596 Tm (-) Tj ET
+0.1 0.13 0.18 rg BT /F1 8.5 Tf 1 0 0 1 52 596 Tm (Programming and Web: HTML5, CSS3, JavaScript; Python \(project experience\)) Tj ET
+0.08 0.32 0.42 rg BT /F2 9 Tf 1 0 0 1 65 582 Tm (-) Tj ET
+0.1 0.13 0.18 rg BT /F1 8.5 Tf 1 0 0 1 52 582 Tm (Machine Learning and Data: Machine learning, data analysis) Tj ET
+0.08 0.32 0.42 rg BT /F2 9 Tf 1 0 0 1 65 568 Tm (-) Tj ET
+0.1 0.13 0.18 rg BT /F1 8.5 Tf 1 0 0 1 52 568 Tm (Tools and Design: Git, GitHub, Figma, wireframing, UML diagrams) Tj ET
+0.08 0.32 0.42 rg BT /F2 10 Tf 1 0 0 1 52 553 Tm (PROJECTS) Tj ET
+0.68 0.75 0.80 RG 0.7 w 52 548 m 543 548 l S
+0.1 0.13 0.18 rg BT /F2 9.5 Tf 1 0 0 1 52 533 Tm (House Price Prediction) Tj ET
+0.3 0.35 0.4 rg BT /F1 8.5 Tf 1 0 0 1 52 520 Tm (Python | Data Analysis | Machine Learning) Tj ET
+0.1 0.13 0.18 rg BT /F1 8.6 Tf 1 0 0 1 52 506 Tm (Explored housing data and contributed to building a machine learning model to predict house prices from) Tj ET
+0.1 0.13 0.18 rg BT /F1 8.6 Tf 1 0 0 1 52 494.5 Tm (property features.) Tj ET
+0.08 0.32 0.42 rg BT /F1 7.5 Tf 1 0 0 1 52 483 Tm (GitHub: github.com/sanduntharaka/house-price-prediction) Tj ET
+0.1 0.13 0.18 rg BT /F2 9.5 Tf 1 0 0 1 52 464 Tm (Drowsiness Detection System) Tj ET
+0.3 0.35 0.4 rg BT /F1 8.5 Tf 1 0 0 1 52 451 Tm (Python | Face Landmark Detection) Tj ET
+0.1 0.13 0.18 rg BT /F1 8.6 Tf 1 0 0 1 52 437 Tm (Developed a Python webcam application to monitor eye closure, head position, yawning, phone use, and) Tj ET
+0.1 0.13 0.18 rg BT /F1 8.6 Tf 1 0 0 1 52 425.5 Tm (face visibility, with voice and beep alerts.) Tj ET
+0.08 0.32 0.42 rg BT /F1 7.5 Tf 1 0 0 1 52 414 Tm (GitHub: github.com/sanduntharaka1011/drowsiness-detection-main) Tj ET
+0.08 0.32 0.42 rg BT /F2 10 Tf 1 0 0 1 52 395 Tm (EDUCATION) Tj ET
+0.68 0.75 0.80 RG 0.7 w 52 390 m 543 390 l S
+0.1 0.13 0.18 rg BT /F2 9.5 Tf 1 0 0 1 52 375 Tm (BSc \(Hons\) in Information Communication Technology) Tj ET
+0.3 0.35 0.4 rg BT /F1 8.5 Tf 1 0 0 1 52 362 Tm (University of Vavuniya | Undergraduate | 2025-Present) Tj ET
+0.1 0.13 0.18 rg BT /F1 8.4 Tf 1 0 0 1 52 348 Tm (Relevant coursework: System Analysis and Design, Database Systems, Web Technologies, Object-Oriented) Tj ET
+0.1 0.13 0.18 rg BT /F1 8.4 Tf 1 0 0 1 52 337 Tm (Programming.) Tj ET
+0.1 0.13 0.18 rg BT /F2 9.5 Tf 1 0 0 1 52 321 Tm (G.C.E. Advanced Level - Technology Stream) Tj ET
+0.3 0.35 0.4 rg BT /F1 8.5 Tf 1 0 0 1 52 308 Tm (Sri Subhuthi National School | 2023/24) Tj ET
+0.1 0.13 0.18 rg BT /F2 9.5 Tf 1 0 0 1 52 289 Tm (Association of Accounting Technicians of Sri Lanka \(AAT\)) Tj ET
+0.3 0.35 0.4 rg BT /F1 8.5 Tf 1 0 0 1 52 276 Tm (Level 1 completed | 2021) Tj ET
+0.08 0.32 0.42 rg BT /F2 10 Tf 1 0 0 1 52 259 Tm (CORE SKILLS) Tj ET
+0.68 0.75 0.80 RG 0.7 w 52 254 m 543 254 l S
+0.1 0.13 0.18 rg BT /F1 8.4 Tf 1 0 0 1 52 239 Tm (Communication | Teamwork | Problem Solving | Time Management | Adaptability) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000354 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4907
+%%EOF
